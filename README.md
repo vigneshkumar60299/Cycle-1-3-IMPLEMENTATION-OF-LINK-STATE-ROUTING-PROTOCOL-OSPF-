@@ -38,7 +38,8 @@ To connect computers in multiple networks using Open Shortest Path First (OSPF) 
 *(Insert diagram or screenshot from Packet Tracer)*
 
 ---
-<img width="919" height="378" alt="image" src="https://github.com/user-attachments/assets/ca993ef1-ac39-413a-a79b-bd26f9cc0615" />
+<img width="955" height="1018" alt="image" src="https://github.com/user-attachments/assets/f12cf76a-6fb9-403f-a6ba-8000dda303c1" />
+
 
 
 ## 🧭 PROCEDURE
@@ -110,7 +111,8 @@ Router1# show ip route
 ```
 ## 📤 OUTPUT
 ---
-<img width="841" height="1013" alt="image" src="https://github.com/user-attachments/assets/54e37780-24ab-404b-bcdf-566a194afcb9" />
+<img width="952" height="1012" alt="image" src="https://github.com/user-attachments/assets/5b5cd1e9-9d00-43cb-b13f-537aceedb5ca" />
+
 
 
 
